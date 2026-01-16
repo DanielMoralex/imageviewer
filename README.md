@@ -151,10 +151,11 @@ Pruebas unitarias para verificar el correcto cálculo de escalado y ajuste de im
 
 ---
 
-## Principios y patrones aplicados
+## Principios, técnicas y patrones aplicados
 
 * Single Responsibility Principle (SRP)
 * Command Pattern
 * MVP (Model–View–Presenter)
+* TDD
 
 
