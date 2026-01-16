@@ -25,7 +25,7 @@ public class ImagePresenter {
         });
     }
 
-    public Image Image() {
+    public Image image() {
         return image;
     }
 

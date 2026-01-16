@@ -1,5 +1,7 @@
 package software.ulpgc.imageviewer.architecture.control;
 
+import software.ulpgc.imageviewer.architecture.ui.ImagePresenter;
+
 public class NextCommand implements Command {
     private final ImagePresenter imagePresenter;
 

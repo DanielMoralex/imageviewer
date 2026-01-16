@@ -1,9 +1,11 @@
 package software.ulpgc.imageviewer.architecture.control;
 
+import software.ulpgc.imageviewer.architecture.ui.ImagePresenter;
+
 public class PrevCommand implements Command{
     private final ImagePresenter imagePresenter;
 
-    public NextCommand(ImagePresenter imagePresenter) {
+    public PrevCommand(ImagePresenter imagePresenter) {
         this.imagePresenter = imagePresenter;
     }
 
